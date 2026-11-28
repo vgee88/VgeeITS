@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /verstuur.php
+
+Sitemap: https://vgeeitsbv.nl/sitemap.xml
