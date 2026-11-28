@@ -1,0 +1,42 @@
+# Uploads the website to TransIP (vgeeitsbv.nl) on every push to main.
+# Secrets (repository settings > Secrets and variables > Actions):
+#   TRANSIP_SSH_KEY      the private deploy key (ed25519, only used for this upload)
+#   TRANSIP_KNOWN_HOSTS  the host keys of vgeeit.ssh.transip.me (ssh-keyscan output)
+name: Deploy to TransIP
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SSH_USER: vgeeitsbvnl
+      SSH_HOST: vgeeit.ssh.transip.me
+      REMOTE_DIR: www/
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up SSH
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.TRANSIP_SSH_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "${{ secrets.TRANSIP_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+
+      - name: Upload the site
+        run: |
+          rsync -rlvz --delete --checksum \
+            --exclude='.git/' --exclude='.github/' --exclude='.gitignore' \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes" \
+            ./ "$SSH_USER@$SSH_HOST:$REMOTE_DIR"
+
+      - name: Remove the key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
