@@ -1,0 +1,4 @@
+# Send www.vgeeitsbv.nl to the bare domain, always over https
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.vgeeitsbv\.nl$ [NC]
+RewriteRule ^ https://vgeeitsbv.nl%{REQUEST_URI} [R=301,L]
