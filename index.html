@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VgeeITS: IT-consultancy en Tobias-beheer voor woningcorporaties</title>
-<meta name="description" content="Senior functioneel beheer van Tobias op Dynamics 365 F&amp;O, Microsoft 365-tenantbeheer en IT-advies, op afstand geleverd aan woningcorporaties.">
+<meta name="description" content="Senior functioneel beheer van Tobias 365 op Dynamics 365 F&amp;O, Microsoft 365-tenantbeheer en IT-advies, op afstand geleverd aan woningcorporaties.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="VgeeITS: IT-consultancy voor woningcorporaties">
 <meta property="og:description" content="Tobias-beheer, Microsoft 365-tenantbeheer, functioneel beheer en IT-advies voor corporaties.">
@@ -54,6 +54,7 @@
   #plan .profile__text { display: grid; gap: var(--s-1); }
   @media (max-width: 639px) { #diensten .frame--photo { --ratio: 75%; aspect-ratio: 4 / 3; height: auto; } }
   @media (max-width: 359px) { .closing .btn--xl { white-space: normal; text-wrap: balance; height: auto; padding-block: var(--s-3); } }
+  @media (min-width: 1024px) and (max-width: 1279px) { #diensten { --h: 2; } }
   @media (min-width: 640px) and (max-width: 1023px) { #diensten { --h: 2; } #tobias .panel { --p-h: 300px; } #tobias .frame--photo { height: 300px; } }
   @media (max-width: 639px) { #tobias .panel { --p-h: 260px; } #tobias .frame--photo { height: 200px; } main > #werkwijze[data-moment]:not(.is-live) { min-height: calc(2 * 100lvh); } }
 </style>
@@ -62,8 +63,8 @@
 <!-- type: service (IT-consultancy voor woningcorporaties; site-kind other)
      deal: hero photo (data-calm left, box), nav nav-split, close close-type, footer footer-columns,
            rhythm dark-band (#tobias), buttons tonal, mark arc, palette oxblood-grey, type hanken
-     moments: pinned-chapters in #werkwijze (de drie stappen van een adviesgesprek)
-     plan: hero 1 / #diensten peek-list 1 / #werkwijze pinned-chapters 2 / #vragen faq 1 / #tobias dark-band 1 /
+     moments: pinned-chapters in #werkwijze (de drie stappen van een kennismaking)
+     plan: hero 1 / #diensten peek-list 1 / #werkwijze pinned-chapters 2 / #faq faq 1 / #tobias dark-band 1 /
            #plan booking-form 1 / footer.closing 1 -->
 
 <header class="nav nav--split">
@@ -76,14 +77,14 @@
           <div class="wrap grid">
             <div class="menu-col span-3">
               <p class="t-label">ERP</p>
-              <a href="#diensten">Tobias-beheer<span>Dynamics 365 F&amp;O voor corporaties</span></a>
+              <a href="#diensten">Tobias-beheer<span>Tobias 365 op Dynamics 365 F&amp;O</span></a>
               <a href="#tobias">Tobias en Microsoft 365<span>Hoe het ERP samenwerkt</span></a>
             </div>
             <div class="menu-col span-3">
               <p class="t-label">Microsoft 365 en advies</p>
-              <a href="#diensten">Tenantbeheer<span>Gebruikers, licenties en Teams</span></a>
+              <a href="#diensten">Tenantbeheer<span>Teams, SharePoint, Entra ID, Intune</span></a>
               <a href="#diensten">Functioneel beheer<span>Wensen vertaald naar inrichting</span></a>
-              <a href="#diensten">IT-consultancy<span>Advies bij migratie en keuzes</span></a>
+              <a href="#diensten">IT-consultancy<span>Migraties en implementaties</span></a>
             </div>
           </div>
         </div>
@@ -94,7 +95,7 @@
     </nav>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>VgeeITS</a>
     <div class="nav__actions">
-      <a class="btn btn--primary" href="#plan">Plan een adviesgesprek</a>
+      <a class="btn btn--primary" href="#plan">Plan een kennismaking</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -104,26 +105,26 @@
 
 <main id="top">
   <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
-    <!-- stand-in: a portiekflat in Leeuwarden; replace with a photograph of a client's housing or of the consultant at work -->
+    <!-- stand-in: Zaanse houten huizen (Rijksdienst voor het Cultureel Erfgoed); replace with a photograph of the consultant at work -->
     <img class="hero__bg" src="assets/img/photo-f23790876-1280.webp" srcset="assets/img/photo-f23790876-780.webp 780w, assets/img/photo-f23790876-1280.webp 1280w, assets/img/photo-f23790876-1920.webp 1920w" sizes="(max-width: 639px) 173vw, 100vw" width="1920" height="1286" alt="Twee Zaanse houten huizen met puntgevels achter een hek, in zwart-wit" style="--ly-pos: 80% 50%; --ly-pos-phone: 55% 50%" fetchpriority="high" decoding="async" data-phone-fill data-source="stand-in" data-subject="housing">
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
-        <h1 id="hero-h">IT-advies voor woning&shy;corporaties</h1>
-        <p class="hero__lead">Vanuit Zaanstad: senior functioneel beheer voor corporaties met Tobias op Microsoft Dynamics 365 F&amp;O en Microsoft 365. Vier diensten, één vaste beheerder.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="#plan">Plan een adviesgesprek<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#diensten">Bekijk de vier diensten</a></div>
+        <h1 id="hero-h">Tobias-beheer voor corporaties</h1>
+        <p class="hero__lead">Ik beheer en verbeter Tobias 365 en uw Microsoft 365-tenant. Senior functioneel beheerder, ervaren met ruim 30 applicaties bij een corporatie.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#plan">Plan een kennismaking<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#diensten">Bekijk de vier diensten</a></div>
       </div>
     </div></div>
   </section>
 
   <section class="section" id="diensten" style="--hm: 2" aria-labelledby="diensten-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="diensten-h">Vier diensten voor corporaties. <span class="muted">Op afstand geleverd.</span></h2></div>
+      <div class="section-head"><h2 id="diensten-h">Vier diensten voor woningcorporaties. <span class="muted">Wanneer ze spelen en wat u krijgt.</span></h2></div>
       <div class="grid grid--top fill" data-peek>
         <ul class="rows span-6">
-          <li data-peek-to="tobias" tabindex="0"><span class="rows__name">Tobias-beheer</span><p>Applicatiebeheer van Tobias op Dynamics 365 F&amp;O: releases, autorisaties, inrichting en vragen van verhuur en financiën.</p></li>
-          <li data-peek-to="tenant" tabindex="0"><span class="rows__name">Microsoft 365-tenantbeheer</span><p>Gebruikers, licenties, Teams, SharePoint en de beveiligingsinstellingen van uw tenant.</p></li>
-          <li data-peek-to="fb" tabindex="0"><span class="rows__name">Functioneel beheer</span><p>Wensen van afdelingen vertalen naar inrichting, wijzigingen testen en de documentatie bijhouden.</p></li>
-          <li data-peek-to="advies" tabindex="0"><span class="rows__name">IT-consultancy</span><p>Advies bij een migratie, een aanbesteding of een nieuwe koppeling, met een plan dat uw team kan uitvoeren.</p></li>
+          <li data-peek-to="tobias" tabindex="0"><span class="rows__name">Tobias-beheer</span><p>Als releases, autorisaties of vragen in Tobias 365 blijven liggen.</p><p><span class="muted">U krijgt</span> een vaste beheerder die wensen vertaalt, test en doorvoert.</p></li>
+          <li data-peek-to="tenant" tabindex="0"><span class="rows__name">Microsoft 365-tenantbeheer</span><p>Als niemand overzicht heeft over gebruikers, licenties en beveiliging.</p><p><span class="muted">U krijgt</span> Teams, SharePoint Online, Entra ID en Intune op orde.</p></li>
+          <li data-peek-to="fb" tabindex="0"><span class="rows__name">Functioneel beheer</span><p>Als wensen blijven hangen tussen gebruikers, IT en leveranciers.</p><p><span class="muted">U krijgt</span> één aanspreekpunt voor wensen, incidenten en leveranciers.</p></li>
+          <li data-peek-to="advies" tabindex="0"><span class="rows__name">IT-consultancy</span><p>Als er een migratie, implementatie of nieuwe koppeling aankomt.</p><p><span class="muted">U krijgt</span> een advies met een plan dat uw eigen team kan uitvoeren.</p></li>
         </ul>
         <div class="frame frame--photo span-6 start-7" style="--ratio: 75%">
           <img class="frame__img" loading="lazy" decoding="async" data-peek-for="tobias" src="assets/img/photo-f146922167-960.webp" srcset="assets/img/photo-f146922167-960.webp 960w, assets/img/photo-f146922167-1280.webp 1280w, assets/img/photo-f146922167-1920.webp 1920w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="733" alt="Woningen aan de Zaan, gezien vanaf het water, rond 1900" data-source="stand-in" data-subject="housing">
@@ -165,7 +166,7 @@
     <div class="wrap grid grid--top">
       <div class="span-5 stack-4">
         <h2 id="faq-h">Vragen over IT-consultancy</h2>
-        <p class="muted">Staat uw vraag er niet bij? Stel hem in het adviesgesprek.</p>
+        <p class="muted">Staat uw vraag er niet bij? Stel hem in de kennismaking.</p>
         <p><a class="link" href="#plan">Ga naar het formulier</a></p>
         <ul class="tools" aria-label="Microsoft-software die ik beheer">
           <li class="ic-chip ic-chip--lg"><img loading="lazy" class="ic" src="assets/icons/microsoft-icon.svg" alt="" width="22" height="22">Dynamics 365 F&amp;O</li>
@@ -177,19 +178,19 @@
         </ul>
       </div>
       <div class="faq span-6 start-7">
-        <div class="faq__item"><h3>Werkt u alleen met Tobias?</h3><p>Nee. Tobias op Dynamics 365 F&amp;O is mijn specialisme, maar ik beheer ook Microsoft 365-tenants en adviseer over de rest van het IT-landschap.</p></div>
-        <div class="faq__item"><h3>Voor welke organisaties werkt u?</h3><p>Voor woningcorporaties. Daar ken ik de processen, van verhuur en incasso tot onderhoud.</p></div>
-        <div class="faq__item"><h3>Werkt u op locatie bij woningcorporaties?</h3><p>Het beheer gebeurt op afstand. Voor een kennismaking of een workshop spreken we iets af.</p></div>
-        <div class="faq__item"><h3>Wat kost IT-consultancy?</h3><p>Dat hangt af van de omvang. Na het adviesgesprek krijgt u een voorstel met uren en tarief.</p></div>
+        <div class="faq__item"><h3>Werkt u alleen met Tobias?</h3><p>Nee. Tobias 365 is mijn specialisme, maar ik beheer ook Microsoft 365 en ken de branchepakketten eromheen, zoals WoningNet, Shareworx en VABI.</p></div>
+        <div class="faq__item"><h3>Welke ervaring heeft u met woningcorporaties?</h3><p>Ik ben functioneel beheerder van ruim 30 applicaties bij een woningcorporatie. Daarvoor werkte ik zes jaar als datacenter-technicus, en ik lever sinds 2011 IT-diensten.</p></div>
+        <div class="faq__item"><h3>Werkt u op locatie bij woningcorporaties?</h3><p>Het beheer gebeurt op afstand, vanuit Zaandam. Voor een kennismaking spreken we een plek af.</p></div>
+        <div class="faq__item"><h3>Wat kost IT-consultancy?</h3><p>Dat hangt af van de omvang. Na de kennismaking krijgt u een voorstel met uren en tarief.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section ground-inverse" id="tobias" aria-labelledby="tobias-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="tobias-h">Tobias op Dynamics 365 F&amp;O. <span class="muted">Het ERP en Microsoft 365 in één hand.</span></h2></div>
+      <div class="section-head"><h2 id="tobias-h">Tobias 365 op Dynamics 365 F&amp;O. <span class="muted">Het ERP en Microsoft 365 in één hand.</span></h2></div>
       <div class="grid grid--top">
-        <div class="panel span-6"><div class="dg" data-diagram><script type="application/json">{"layout":"hub","ground":"none","motion":{"pulse":"none"},"alt":"Tobias op Dynamics 365 F&O, met verhuur, incasso en onderhoud, gekoppeld aan Teams, Outlook, Excel en OneDrive.","center":{"label":"Tobias","icon":"logos:microsoft-icon"},"spokes":[{"label":"Verhuur","icon":"ui:key-round"},{"label":"Incasso","icon":"ui:receipt"},{"label":"Onderhoud","icon":"ui:wrench"},{"label":"Teams","icon":"teams"},{"label":"Outlook","icon":"file:outlook"},{"label":"Excel","icon":"xlsx"},{"label":"OneDrive","icon":"logos:microsoft-onedrive"}]}</script></div></div>
+        <div class="panel span-6"><div class="dg" data-diagram><script type="application/json">{"layout":"hub","ground":"none","motion":{"pulse":"none"},"alt":"Tobias 365 op Dynamics 365 F&O, met verhuur, incasso en onderhoud, gekoppeld aan Teams, Outlook, Excel en OneDrive.","center":{"label":"Tobias","icon":"logos:microsoft-icon"},"spokes":[{"label":"Verhuur","icon":"ui:key-round"},{"label":"Incasso","icon":"ui:receipt"},{"label":"Onderhoud","icon":"ui:wrench"},{"label":"Teams","icon":"teams"},{"label":"Outlook","icon":"file:outlook"},{"label":"Excel","icon":"xlsx"},{"label":"OneDrive","icon":"logos:microsoft-onedrive"}]}</script></div></div>
         <div class="frame frame--photo span-6 start-7">
           <img class="frame__img" src="assets/img/photo-f23613255-960.jpg" srcset="assets/img/photo-f23613255-500.jpg 500w, assets/img/photo-f23613255-960.jpg 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="716" alt="Panorama van de huizen langs de Zaan bij Koog aan de Zaan, in zwart-wit" loading="lazy" decoding="async" data-source="stand-in" data-subject="housing">
         </div>
@@ -200,13 +201,15 @@
   <section class="section" id="plan" style="--hm: 2" aria-labelledby="plan-h">
     <div class="wrap grid grid--top">
       <div class="span-5 stack-4">
-        <h2 id="plan-h">Plan een adviesgesprek</h2>
+        <h2 id="plan-h">Plan een kennismaking</h2>
         <p class="t-lead">Vertel kort met welke systemen uw corporatie werkt en waar u hulp bij zoekt. Ik neem per e-mail contact op om een moment te kiezen.</p>
+        <p>Liever direct mailen? <a class="link" href="mailto:info@vgeeitsbv.nl?subject=Kennismaking">info@vgeeitsbv.nl</a></p>
+        <p class="muted">Referenties zijn op aanvraag beschikbaar.</p>
       </div>
       <div class="span-6 start-7 plan-right">
       <div class="card form-card">
         <!-- posts to verstuur.php, which mails info@vgeeitsbv.nl -->
-        <form class="form" action="/verstuur.php" method="post" data-endpoint="/verstuur.php" data-sent="Uw aanvraag voor een adviesgesprek is verstuurd. Ik reageer per e-mail." data-sending="Bezig met versturen" data-failed="Niet verstuurd: er ging iets mis met de verbinding. Wat u typte staat er nog; probeer het opnieuw of mail naar info@vgeeitsbv.nl." data-fix="Nog {n} veld(en) aanvullen." novalidate>
+        <form class="form" action="/verstuur.php" method="post" data-endpoint="/verstuur.php" data-sent="Uw verzoek voor een kennismaking is verstuurd. Ik reageer per e-mail." data-sending="Bezig met versturen" data-failed="Niet verstuurd: er ging iets mis met de verbinding. Wat u typte staat er nog; probeer het opnieuw of mail naar info@vgeeitsbv.nl." data-fix="Nog {n} veld(en) aanvullen." novalidate>
           <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="field"><label for="f-name">Naam</label>
             <input id="f-name" name="naam" type="text" autocomplete="name" required aria-describedby="f-name-err">
@@ -220,7 +223,7 @@
           <div class="field field--full"><label for="f-msg">Waar gaat het over</label>
             <textarea id="f-msg" name="bericht" rows="4" required aria-describedby="f-msg-err"></textarea>
             <p class="field__error" id="f-msg-err" hidden>Schrijf in een paar woorden waar u hulp bij zoekt.</p></div>
-          <div class="btn-row"><button class="btn btn--primary" type="submit">Plan een adviesgesprek</button></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Plan een kennismaking</button></div>
           <p class="form__status" role="status" data-form-status></p>
           <p class="t-small muted">Ik reageer per e-mail.</p>
         </form>
@@ -242,10 +245,10 @@
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
-        <h2 id="close-h">Een gesprek over Tobias of Microsoft 365</h2>
+        <h2 id="close-h">Kennismaken over Tobias of Microsoft 365</h2>
         <p>Voor woningcorporaties, op afstand geleverd.</p>
       </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="#plan">Plan een adviesgesprek<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <a class="btn btn--primary btn--xl btn--wide" href="#plan">Plan een kennismaking<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <div class="closing__links">
       <div class="grid">
@@ -256,10 +259,10 @@
         <div class="span-2 footer__col"><h3>Diensten</h3><ul><li><a href="#diensten">Tobias-beheer</a></li><li><a href="#diensten">Tenantbeheer</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Werkwijze</h3><ul><li><a href="#werkwijze">Drie stappen</a></li><li><a href="#plan">Formulier</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Tobias</h3><ul><li><a href="#tobias">ERP en Microsoft 365</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Vragen</h3><ul><li><a href="#faq">Veelgestelde vragen</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Vragen</h3><ul><li><a href="#faq">Veelgestelde vragen</a></li><li><a href="#plan">Contact</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 VgeeITS</span>
+        <span>&copy; 2026 VGEE ITS B.V.</span>
         <span>Productnamen en logo's zijn merken van hun eigenaren.</span>
         <div class="socials"><a href="https://www.linkedin.com/in/vikaash-mohan/" rel="me noopener" target="_blank" aria-label="Vikaash Mohan op LinkedIn"><img loading="lazy" class="ic" src="assets/icons/linkedin-icon.svg" alt="" width="24" height="24"></a></div>
         <a class="credits" href="credits.html">Foto's via Wikimedia Commons</a>
@@ -269,7 +272,7 @@
 </footer>
 
 <nav class="actionbar" aria-label="Snelle acties">
-  <a class="btn btn--primary" href="#plan">Plan een adviesgesprek</a>
+  <a class="btn btn--primary" href="#plan">Plan een kennismaking</a>
 </nav>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

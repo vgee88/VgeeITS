@@ -1,5 +1,5 @@
 <?php
-// Receives the "Plan een adviesgesprek" form from index.html and mails it to info@vgeeitsbv.nl.
+// Receives the "Plan een kennismaking" form from index.html and mails it to info@vgeeitsbv.nl.
 // Answers with JSON: 200 when PHP's mail() accepted the message, 4xx for bad input, 5xx when sending failed.
 declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
@@ -35,7 +35,7 @@ $bericht    = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]+/u', '', $bericht)
 if ($naam === '' || $corporatie === '' || $bericht === '') answer(422, 'Vul alle velden in.');
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) answer(422, 'Vul een geldig e-mailadres in.');
 
-$subject = 'Adviesgesprek aangevraagd: ' . $corporatie;
+$subject = 'Kennismaking aangevraagd: ' . $corporatie;
 $body = "Nieuwe aanvraag via vgeeitsbv.nl\n\n"
       . "Naam:        $naam\n"
       . "Corporatie:  $corporatie\n"
