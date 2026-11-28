@@ -48,6 +48,7 @@
   #tobias .panel { --p-h: 440px; }
   #tobias .frame--photo { height: var(--p-h, 440px); }
   #vragen .tools { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-5) 0 0; padding: 0; list-style: none; }
+  #plan .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   #plan .profile { flex-direction: row; align-items: center; gap: var(--s-5); margin-top: var(--s-5); color: var(--ink); text-decoration: none; }
   #plan .profile > .ic { width: 48px; height: 48px; flex: none; }
   #plan .profile__text { display: grid; gap: var(--s-1); }
@@ -204,8 +205,9 @@
       </div>
       <div class="span-6 start-7 plan-right">
       <div class="card form-card">
-        <!-- stand-in: mailto on .example; replace with the client's form address (data-endpoint) -->
-        <form class="form" action="mailto:hallo@vgeeits.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Uw aanvraag voor een adviesgesprek is verstuurd. Ik reageer per e-mail." novalidate>
+        <!-- posts to verstuur.php, which mails info@vgeeitsbv.nl -->
+        <form class="form" action="/verstuur.php" method="post" data-endpoint="/verstuur.php" data-sent="Uw aanvraag voor een adviesgesprek is verstuurd. Ik reageer per e-mail." data-sending="Bezig met versturen" data-failed="Niet verstuurd: er ging iets mis met de verbinding. Wat u typte staat er nog; probeer het opnieuw of mail naar info@vgeeitsbv.nl." data-fix="Nog {n} veld(en) aanvullen." novalidate>
+          <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="field"><label for="f-name">Naam</label>
             <input id="f-name" name="naam" type="text" autocomplete="name" required aria-describedby="f-name-err">
             <p class="field__error" id="f-name-err" hidden>Vul uw naam in.</p></div>
